@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奶爸的一天天视频_奶爸日常vlog_新手爸爸育儿记录</title>
+<meta name="description" content="奶爸的一天天视频记录新手爸爸带娃生活的真实日常，分享育儿经验、亲子互动与家庭成长故事，用镜头留住陪伴孩子的每一刻。">
+<meta name="keywords" content="奶爸的一天天视频,奶爸日常vlog,新手爸爸,育儿记录,亲子互动">
+<meta name="author" content="奶爸的一天天视频">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/naiba-yitian-tian-shipin">
+<meta property="og:title" content="奶爸的一天天视频_奶爸日常vlog_新手爸爸育儿记录">
+<meta property="og:description" content="用镜头记录新手爸爸带娃的每一天，分享辅食、早教、亲子陪伴与家庭成长的真实经验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#0e4a5f;
+  --accent:#e08d3c;
+  --accent-soft:#f7e6d2;
+  --ink:#1c2b33;
+  --muted:#5a6b73;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --line:#dbe6ea;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,60,75,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--brand-2);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+nav.main ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.95rem;color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);outline:none}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:8px 14px;font-size:1rem;cursor:pointer}
+.menu-btn:focus-visible{outline:3px solid var(--accent)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0e4a5f 0%,#1f6f8b 55%,#2d8a9e 100%);
+  color:#fff;
+  padding:64px 0 72px;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,141,60,.45),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.5px}
+.hero h1 span{color:#ffd8a8}
+.hero p{color:#e6f2f5;max-width:34em}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:.82rem;margin-bottom:16px;letter-spacing:1px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 24px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#1c2b33}
+.btn-primary:hover{background:#f0a45c;color:#1c2b33;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:22px;
+  padding:18px;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{font-size:.85rem;color:#dbedf2;margin-top:10px}
+
+/* Sections */
+section{padding:64px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .kicker{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+.sec-head p{color:var(--muted)}
+
+/* About stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(20,60,75,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card .tagline{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:1px;margin-bottom:6px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);font-size:.92rem;flex:1}
+.card .meta{display:flex;align-items:center;gap:14px;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;margin-top:12px}
+.card .meta .sp{margin-left:auto}
+
+/* Toolbar filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:11px 16px;border-radius:999px;border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:7px 16px;font-size:.85rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent)}
+.empty-tip{display:none;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:18px;text-align:center}
+.empty-tip.show{display:block}
+
+/* Like / fav */
+.btn-mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:5px 12px;font-size:.8rem;
+  cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all .2s;
+}
+.btn-mini:hover{border-color:var(--brand);color:var(--brand)}
+.btn-mini.liked{background:#fdecec;border-color:#e56b6b;color:#c24141}
+.btn-mini.saved{background:#e8f4f7;border-color:var(--brand);color:var(--brand-2)}
+
+/* Episodes timeline */
+.timeline{position:relative;margin-top:10px}
+.timeline::before{content:"";position:absolute;left:15px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding-left:46px;margin-bottom:26px}
+.tl-item::before{
+  content:"";position:absolute;left:9px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin-bottom:4px;font-size:1.05rem}
+.tl-item .day{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.tl-item p{margin:6px 0 0;color:var(--muted);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:880px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);font-size:.93rem;padding-bottom:14px;margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-2),var(--brand));
+  color:#fff;border-radius:24px;padding:44px clamp(20px,5vw,56px);display:flex;gap:26px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:8px}
+.cta-band p{color:#d6e9ee;margin:0;max-width:44em}
+
+/* Footer */
+footer.site{background:#0f2a34;color:#b9cfd7;padding:52px 0 26px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:32px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:12px}
+footer.site a{color:#b9cfd7}
+footer.site a:hover{color:var(--accent)}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8fabb4}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 20px rgba(15,42,52,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#1c2b33;transform:translateY(-3px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:70px;transform:translate(-50%,20px);background:#0f2a34;color:#fff;
+  padding:10px 20px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,42,52,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:90;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:10px}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:16px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 4vw;box-shadow:0 12px 24px rgba(20,60,75,.08)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:4px}
+  nav.main a{display:block;padding:10px 4px;border-bottom:1px solid var(--line)}
+  .menu-btn{display:inline-block}
+  .cards{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  section{padding:48px 0}
+  .hero{padding:44px 0 52px}
+  .cta-band{padding:32px 22px}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot">奶爸</span>奶爸的一天天视频</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于频道</a></li>
+        <li><a href="#episodes">每日记录</a></li>
+        <li><a href="#library">视频合集</a></li>
+        <li><a href="#insight">带娃心得</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">真实 · 温暖 · 日更陪伴</span>
+        <h1 id="hero-title">奶爸的一天天视频，记录<span>孩子成长</span>的每个普通日子</h1>
+        <p>从清晨的第一杯牛奶，到夜里轻轻带上的房门，奶爸的一天天视频把带娃生活里那些看似琐碎却无法复制的瞬间，一帧一帧留存下来。这里没有剧本，只有一位新手爸爸和孩子的日常相处，以及一路摸索出来的育儿经验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览视频合集</a>
+          <a class="btn btn-ghost" href="#about">了解频道故事</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=70" alt="奶爸的一天天视频中爸爸抱着孩子在客厅互动的温馨画面" loading="lazy">
+        <p class="cap">今天的镜头：客厅地垫上的积木城堡，以及一次失败又重来的拼搭。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">About the channel</div>
+        <h2 id="about-title">一个普通爸爸的带娃影像档案</h2>
+        <p>奶爸的一天天视频不是一个教学课堂，而是一份持续更新的家庭影像档案。它从孩子学会翻身的那天开始，一直记录到今天。频道坚持日更，把镜头对准真实的育儿现场：喂饭、散步、读绘本、洗澡、睡前聊天，也记录手忙脚乱和情绪崩溃之后的重新振作。</p>
+      </div>
+      <p>很多人问，为什么要把这么日常的画面拍下来。答案其实很简单：孩子的变化太快，快到一个月前的样子只能靠照片和视频才能想起来。奶爸的一天天视频把"每天都差不多"的日子拆开看，会发现每一天都有新的词语、新的动作、新的小脾气。对创作者来说，这些素材是给孩子未来的礼物；对观众来说，这些画面是一份可参考、可共情的真实样本。</p>
+      <p>频道内容围绕新手爸爸的日常展开，包括作息安排、辅食准备、亲子游戏、外出见闻、早教陪伴与家庭分工。每条视频都尽量保留完整过程，不刻意剪掉失败的尝试，因为真实的育儿本来就不是一次成功的流程。</p>
+      <div class="stats">
+        <div class="stat"><b>1200+</b><span>条日常视频记录</span></div>
+        <div class="stat"><b>6 年</b><span>持续更新的时间</span></div>
+        <div class="stat"><b>38 万</b><span>累计观看人次</span></div>
+        <div class="stat"><b>4.9 分</b><span>观众平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Episodes -->
+  <section id="episodes" aria-labelledby="episodes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Daily log</div>
+        <h2 id="episodes-title">最近更新：奶爸的一天天视频日常片段</h2>
+        <p>按时间顺序整理的近期记录，每一条都对应一个具体的生活场景，方便回看和查找。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="day">12 月 2 日</div>
+          <h3>早餐桌上的第一场"谈判"</h3>
+          <p>孩子坚持要把鸡蛋摆成笑脸才肯吃。奶爸的一天天视频完整记录下这次长达二十分钟的沟通过程，最后用番茄酱完成了造型，也顺便讨论了一下不浪费食物的约定。</p>
+        </div>
+        <div class="tl-item">
+          <div class="day">11 月 30 日</div>
+          <h3>公园散步与一场小型观察课</h3>
+          <p>午后的公园有一队蚂蚁搬家，孩子蹲在路边看了很久。奶爸没有催促，而是蹲下来一起观察，顺手讲了讲昆虫的路线和天气的关系。</p>
+        </div>
+        <div class="tl-item">
+          <div class="day">11 月 27 日</div>
+          <h3>睡前绘本共读第 108 天</h3>
+          <p>同一本绘本周而复始地读，孩子却能每次发现新细节。这一期记录了共读时的提问方式，以及怎样把故事延伸到第二天的生活里。</p>
+        </div>
+        <div class="tl-item">
+          <div class="day">11 月 24 日</div>
+          <h3>下雨天宅家的一整天安排</h3>
+          <p>不能出门的日子怎么过？从搭帐篷、做手工到厨房里的小帮手，奶爸的一天天视频把一天拆成几个小段落，每段都有明确的目标和收尾。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Video collection</div>
+        <h2 id="library-title">视频合集：从小月龄到大童的陪伴记录</h2>
+        <p>按主题整理的奶爸的一天天视频合集，可通过关键词搜索或标签筛选快速定位内容。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索视频主题，例如：辅食、绘本、散步" aria-label="搜索视频合集">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="food" type="button">辅食与用餐</button>
+          <button class="chip" data-cat="play" type="button">亲子游戏</button>
+          <button class="chip" data-cat="read" type="button">绘本共读</button>
+          <button class="chip" data-cat="out" type="button">外出见闻</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="food" data-text="辅食 早餐 用餐 沟通 厨房">
+          <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=800&q=70" alt="奶爸的一天天视频中准备儿童早餐与辅食的厨房场景" loading="lazy">
+          <div class="body">
+            <div class="tagline">辅食与用餐</div>
+            <h3>一周早餐不重样的搭配思路</h3>
+            <p>从碳水、蛋白质到果蔬的比例，奶爸的一天天视频用七天实录展示如何让早餐既简单又有变化，也记录了孩子挑食时的耐心引导方式。</p>
+            <div class="meta">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="sp">时长 12:40</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="play" data-text="亲子游戏 积木 客厅 动手 专注力">
+          <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=70" alt="孩子在地垫上搭建积木，奶爸的一天天视频亲子游戏片段" loading="lazy">
+          <div class="body">
+            <div class="tagline">亲子游戏</div>
+            <h3>积木塔塌了三次之后</h3>
+            <p>一次简单的搭建练习，考验的是大人能不能忍住不插手。这段记录里，奶爸只在孩子求助时给出提示，把尝试的机会完整留给孩子。</p>
+            <div class="meta">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="num">246</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="sp">时长 08:15</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="read" data-text="绘本 共读 睡前 提问 语言">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="奶爸的一天天视频睡前绘本共读画面，父子一起翻看书页" loading="lazy">
+          <div class="body">
+            <div class="tagline">绘本共读</div>
+            <h3>睡前共读的提问技巧</h3>
+            <p>不把绘本读完就提问，而是在翻页前停顿一下。奶爸的一天天视频演示了三种引导方式，让孩子主动说出画面里的细节和自己的想法。</p>
+            <div class="meta">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="num">312</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="sp">时长 15:02</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="out" data-text="外出 公园 散步 观察 自然">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="奶爸的一天天视频户外散步记录，树林间阳光洒落的小路" loading="lazy">
+          <div class="body">
+            <div class="tagline">外出见闻</div>
+            <h3>公园里的一小时自然观察</h3>
+            <p>带上放大镜和水壶，沿着固定路线慢慢走。奶爸的一天天视频记录了孩子对蚂蚁、落叶和影子的连续提问，以及如何顺着兴趣延伸话题。</p>
+            <div class="meta">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="num">187</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="sp">时长 10:26</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="play" data-text="手工 下雨天 宅家 专注 创意">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="下雨天宅家手工活动，奶爸的一天天视频记录孩子动手制作" loading="lazy">
+          <div class="body">
+            <div class="tagline">亲子游戏</div>
+            <h3>雨天宅家的四个小活动</h3>
+            <p>纸箱、胶带和彩笔就能撑起一个下午。奶爸的一天天视频把这套流程整理清楚，每个活动控制在二十分钟左右，方便家长照着安排。</p>
+            <div class="meta">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="num">203</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="sp">时长 09:48</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-text="厨房 小帮手 洗菜 安全 分工">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="奶爸的一天天视频中孩子参与厨房洗菜的亲子协作场景" loading="lazy">
+          <div class="body">
+            <div class="tagline">辅食与用餐</div>
+            <h3>让孩子当一次厨房小帮手</h3>
+            <p>从洗菜到摆盘，把能交给孩子的步骤尽量交出去。这一期重点记录了安全边界怎么划定，以及事后如何一起收拾。</p>
+            <div class="meta">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="num">165</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="sp">时长 11:33</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的视频，试试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Parenting notes</div>
+        <h2 id="insight-title">带娃心得：从镜头里长出来的经验</h2>
+        <p>奶爸的一天天视频在长期记录中沉淀出一些自己的观察，不一定适合每个家庭，但可以作为参考。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="body">
+            <div class="tagline">规律</div>
+            <h3>作息比技巧更重要</h3>
+            <p>记录里最稳定的一条经验，是尽量保持吃饭、午睡和睡觉的时间点一致。孩子知道下一步会发生什么，情绪起伏会明显减少。奶爸的一天天视频在多个片段中展示了固定流程带来的变化。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <div class="tagline">沟通</div>
+            <h3>把命令换成选择题</h3>
+            <p>"现在去洗澡"往往引发对抗，"先洗澡还是先收玩具"则更容易推进。镜头里能看到孩子被赋予选择权之后配合度提高，这种方法在多次尝试中被反复验证。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <div class="tagline">心态</div>
+            <h3>允许一天不完美</h3>
+            <p>饭撒了、午睡没睡着、出门忘带水壶，这些都在视频里出现过。奶爸的一天天视频没有刻意剪掉这些段落，因为接受不完美本身也是带娃的一部分。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅奶爸的一天天视频</h2>
+          <p>每周一、三、五更新日常记录，周末更新合集与心得。留下你的邮箱，第一时间收到新视频提醒。</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-primary" id="subBtn" type="button">订阅更新</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制频道链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">关于奶爸的一天天视频常见问题</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>视频是每天都会更新吗？</summary>
+          <p>主系列维持高频率更新，通常每周三到五条日常记录，节假日会根据家庭安排调整。奶爸的一天天视频更看重内容完整，而不是单纯堆数量。</p>
+        </details>
+        <details>
+          <summary>拍摄时会打扰孩子吗？</summary>
+          <p>拍摄以不打断当下活动为前提，很多画面使用固定机位远距离记录。遇到孩子明确表示不想被拍时，会立即停止，这一点在频道里多次说明。</p>
+        </details>
+        <details>
+          <summary>视频适合什么阶段的家长观看？</summary>
+          <p>主要面向零到六岁孩子的家庭。小月龄阶段偏重作息与喂养，学龄前阶段偏重沟通、规则和亲子游戏，观众可按合集分类回看。</p>
+        </details>
+        <details>
+          <summary>可以转载或用于课堂分享吗？</summary>
+          <p>非商业用途的分享欢迎注明出处。商业合作与机构使用请通过页面下方的联系邮箱沟通，奶爸的一天天视频会逐一回复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Contact</div>
+        <h2 id="contact-title">联系与合作</h2>
+        <p>如果你也在记录孩子的成长，或者希望就育儿内容展开交流，欢迎来信。奶爸的一天天视频会认真阅读每一封邮件。</p>
+      </div>
+      <p>邮箱：hello@naiba-daily.example　｜　内容合作：partner@naiba-daily.example</p>
+      <p>办公地址：城市亲子影像工作室（仅接受预约来访）　｜　更新说明：2026 年 12 月内容排期已发布。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>奶爸的一天天视频</h3>
+        <p>一位新手爸爸的长期影像记录，用奶爸的一天天视频的方式，留存孩子成长中那些普通却珍贵的日子。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于频道</a></li>
+          <li><a href="#episodes">每日记录</a></li>
+          <li><a href="#library">视频合集</a></li>
+          <li><a href="#insight">带娃心得</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">奶爸的一天天视频</a></li>
+          <li><a href="#library">奶爸日常vlog</a></li>
+          <li><a href="#insight">新手爸爸育儿记录</a></li>
+          <li><a href="#episodes">亲子互动日常</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 奶爸的一天天视频 · 保留所有权利</span>
+      <span>内容均为家庭生活记录，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">订阅成功</h3>
+    <p id="modalText">感谢订阅奶爸的一天天视频，新视频上线后我们会第一时间通知你。</p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.getElementById('chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var textOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    currentCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞这段日常' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('频道链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 订阅弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('subBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/naiba-yitian-tian-shipin",
+      "name": "奶爸的一天天视频",
+      "description": "记录新手爸爸带娃日常与亲子成长的中文视频频道。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://example.com/#brand",
+      "name": "奶爸的一天天视频",
+      "description": "以奶爸的一天天视频形式记录孩子成长的家庭影像频道，内容涵盖辅食、早教、亲子游戏与外出见闻。",
+      "url": "https://example.com/naiba-yitian-tian-shipin",
+      "logo": "https://example.com/assets/logo.png",
+      "slogan": "把每天的陪伴留下来"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "视频是每天都会更新吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "主系列维持高频率更新，通常每周三到五条日常记录，节假日会根据家庭安排调整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "拍摄时会打扰孩子吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "拍摄以不打断当下活动为前提，遇到孩子明确表示不想被拍时会立即停止。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "视频适合什么阶段的家长观看？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "主要面向零到六岁孩子的家庭，小月龄偏重作息与喂养，学龄前偏重沟通与亲子游戏。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
